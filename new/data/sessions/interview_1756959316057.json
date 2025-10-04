@@ -1,0 +1,79 @@
+{
+  "id": "interview_1756959316057",
+  "name": "Naeem Shaikh",
+  "jobDescription": "frontend dev",
+  "resumeHighlights": "xyz",
+  "conversations": [
+    {
+      "q": "Tell me about a time you had to learn a new technology or framework quickly for a project.  Walk me through your process, the challenges you faced, and the outcome.",
+      "a": "hhhh",
+      "eval": {
+        "relevance": 5,
+        "completeness": 5,
+        "structure": 5,
+        "specificity": 5,
+        "impact": 5,
+        "professionalism": 5,
+        "coverage": 50,
+        "clarity": 50,
+        "depth": 50,
+        "eyeContact": 0,
+        "suggestions": [
+          "Provide more specific examples",
+          "Structure your response more clearly",
+          "Include measurable results"
+        ]
+      }
+    },
+    {
+      "q": "In your previous example, you mentioned encountering challenges while learning [mention a specific technology or framework from A1]. Can you describe a situation where you had to debug a particularly complex frontend issue, and how you systematically approached identifying and resolving the root cause?",
+      "a": "gg",
+      "eval": {
+        "relevance": 5,
+        "completeness": 5,
+        "structure": 5,
+        "specificity": 5,
+        "impact": 5,
+        "professionalism": 5,
+        "coverage": 50,
+        "clarity": 50,
+        "depth": 50,
+        "eyeContact": 0,
+        "suggestions": [
+          "Provide more specific examples",
+          "Structure your response more clearly",
+          "Include measurable results"
+        ]
+      }
+    },
+    {
+      "q": "Let's say you're working on a complex, feature-rich single-page application.  Describe how you would approach the design and implementation of a component architecture to ensure maintainability, scalability, and testability as the application grows and evolves.  Include specific examples of patterns or techniques you'd employ.",
+      "a": "zz",
+      "eval": {
+        "relevance": 5,
+        "completeness": 5,
+        "structure": 5,
+        "specificity": 5,
+        "impact": 5,
+        "professionalism": 5,
+        "coverage": 50,
+        "clarity": 50,
+        "depth": 50,
+        "eyeContact": 0,
+        "suggestions": [
+          "Provide more specific examples",
+          "Structure your response more clearly",
+          "Include measurable results"
+        ]
+      }
+    }
+  ],
+  "currentQuestion": "Let's say you're working on a complex, feature-rich single-page application.  Describe how you would approach the design and implementation of a component architecture to ensure maintainability, scalability, and testability as the application grows and evolves.  Include specific examples of patterns or techniques you'd employ.",
+  "qaIndex": 3,
+  "maxQuestions": 3,
+  "startTime": "2025-09-04T04:15:16.057Z",
+  "status": "completed",
+  "endTime": "2025-09-04T04:15:16.057Z",
+  "overallScore": 20,
+  "eyeContactScore": 0
+}

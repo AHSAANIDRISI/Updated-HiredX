@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Upload Test</title>
+</head>
+<body>
+    <h1>Manual Upload Test</h1>
+    <p>Open browser console and navigate to: <a href="http://localhost:8082/resume-scanner" target="_blank">http://localhost:8082/resume-scanner</a></p>
+    <p>Click the upload button and check console for debug logs.</p>
+    
+    <h2>Expected Console Logs:</h2>
+    <ul>
+        <li>"Upload button clicked" or "Drag area clicked"</li>
+        <li>"File input element: [HTMLInputElement]"</li>
+        <li>"File input change event triggered" (after file selection)</li>
+        <li>"Selected files: [FileList]"</li>
+        <li>"Processing file: [filename]"</li>
+    </ul>
+    
+    <h2>If no logs appear:</h2>
+    <p>The click events are not being triggered, indicating a React event handling issue.</p>
+</body>
+</html>

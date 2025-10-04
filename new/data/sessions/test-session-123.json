@@ -1,0 +1,9 @@
+{
+  "id": "test-session-123",
+  "name": "Test Interview Session",
+  "jobDescription": "Software Engineer",
+  "resumeHighlights": "5 years experience",
+  "conversations": [],
+  "qaIndex": 1,
+  "status": "active"
+}

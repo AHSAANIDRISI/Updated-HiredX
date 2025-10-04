@@ -1,0 +1,38 @@
+{
+  "id": "interview_1756841031282",
+  "name": "Naeem Shaikh",
+  "jobDescription": "FF",
+  "resumeHighlights": "FF",
+  "conversations": [
+    {
+      "q": "Tell me about a time you faced a significant technical challenge.  How did you approach problem-solving, and what was the outcome?",
+      "a": "NOTHIN",
+      "eval": {
+        "relevance": 5,
+        "completeness": 5,
+        "structure": 5,
+        "specificity": 5,
+        "impact": 5,
+        "professionalism": 5,
+        "coverage": 50,
+        "clarity": 50,
+        "depth": 50,
+        "eyeContact": 42,
+        "suggestions": [
+          "Provide more specific examples",
+          "Structure your response more clearly",
+          "Include measurable results"
+        ]
+      }
+    }
+  ],
+  "currentQuestion": "Given your lack of response to the previous question regarding a significant technical challenge, can you describe your typical approach to troubleshooting and debugging complex software issues, focusing on a specific example from your experience?",
+  "qaIndex": 2,
+  "maxQuestions": 5,
+  "startTime": "2025-09-02T19:23:51.282Z",
+  "status": "terminated",
+  "endTime": "2025-09-02T19:24:39.849Z",
+  "terminationReason": "Tab switch detected - Interview integrity compromised",
+  "overallScore": 0,
+  "eyeContactScore": 0
+}
